@@ -135,7 +135,7 @@ export default function App() {
             <Microscope size={26} />
           </div>
           <div>
-            <h1>ColorSeg Skin Analyzer</h1>
+            <h1>Skin Lesion Classifier AI</h1>
             <p>Triagem Dermatoscópica Híbrida • PDI + MobileNetV2</p>
           </div>
         </div>
